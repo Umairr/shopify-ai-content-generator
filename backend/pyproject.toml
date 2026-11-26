@@ -1,0 +1,21 @@
+[project]
+name = "shopify-ai-content-generator"
+version = "1.0.0"
+description = "Generate SEO product copy for Shopify with an LLM, review it, and bulk-publish it safely."
+readme = "../README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
+    "openai>=1.99",
+    "pydantic>=2.8",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
